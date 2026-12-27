@@ -1,0 +1,26 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    "minecraft:coal_block",
+    "minecraft:coal_block",
+    "minecraft:coal_block",
+    "minecraft:coal_block",
+    "minecraft:coal_block",
+    "minecraft:coal_block",
+    "minecraft:coal_block",
+    "minecraft:coal_block"
+  ],
+  "fluid_ingredients": [
+    {
+      "type": "fluid_stack",
+      "amount": 27000,
+      "fluid": "minecraft:lava"
+    }
+  ],
+  "heat_requirement": "superheated",
+  "results": [
+    {
+      "id": "minecraft:diamond"
+    }
+  ]
+}

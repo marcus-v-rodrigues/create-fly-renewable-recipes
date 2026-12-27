@@ -1,0 +1,14 @@
+{
+  "type": "create:milling",
+  "ingredient": "minecraft:flint",
+  "processing_time": 100,
+  "results": [
+    {
+      "id": "minecraft:sand"
+    },
+    {
+      "id": "minecraft:clay_ball",
+      "chance": 0.25
+    }
+  ]
+}

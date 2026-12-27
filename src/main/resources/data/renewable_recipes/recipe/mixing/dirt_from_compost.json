@@ -1,0 +1,22 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    "minecraft:gravel",
+    "minecraft:sand",
+    "minecraft:bone_meal",
+    "minecraft:bone_meal"
+  ],
+  "fluid_ingredients": [
+    {
+      "type": "fluid_stack",
+      "amount": 13500,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:dirt",
+      "count": 2
+    }
+  ]
+}

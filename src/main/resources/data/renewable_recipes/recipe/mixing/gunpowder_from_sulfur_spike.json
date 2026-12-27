@@ -1,0 +1,16 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    "minecraft:sulfur_spike",
+    "minecraft:charcoal",
+    "minecraft:charcoal",
+    "minecraft:bone_meal"
+  ],
+  "heat_requirement": "heated",
+  "results": [
+    {
+      "id": "minecraft:gunpowder",
+      "count": 4
+    }
+  ]
+}

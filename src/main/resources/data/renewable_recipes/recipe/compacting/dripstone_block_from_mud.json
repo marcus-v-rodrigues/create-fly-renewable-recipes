@@ -1,0 +1,14 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    "minecraft:mud",
+    "minecraft:mud",
+    "minecraft:calcite"
+  ],
+  "results": [
+    {
+      "id": "minecraft:dripstone_block",
+      "count": 2
+    }
+  ]
+}
