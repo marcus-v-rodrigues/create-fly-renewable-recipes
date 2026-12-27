@@ -1,40 +1,42 @@
 # Create Fly: Renewable Recipes
 
-Mod Fabric **somente de dados** (sem código Java) que adiciona receitas balanceadas e renováveis de automação para o **Create Fly**.
+A **data-only** Fabric mod (no Java code) that adds balanced, renewable automation recipes for **Create Fly**.
 
-## O que o mod faz
+## What it does
 
-Adiciona receitas no namespace `renewable_recipes` (`data/renewable_recipes/recipe/`) para tornar renováveis e automatizáveis recursos úteis no jogo utilizando as máquinas do Create Fly (`compacting`, `mixing`, `crushing`, `milling`, `filling`) e fornalha potente (`blasting`).
+Adds recipes under the `renewable_recipes` namespace (`data/renewable_recipes/recipe/`) to make useful resources renewable and automatable using Create Fly machines (`compacting`, `mixing`, `crushing`, `milling`, `filling`) and the blast furnace (`blasting`).
 
-## Requisitos
+See [RECIPES.md](RECIPES.md) for the full list of recipes, ingredients, fluids, and outputs.
+
+## Requirements
 
 - **Minecraft**: `26.4.1` (`~26.4.1`)
 - **Fabric Loader**: `>=0.20.1`
-- **Fabric API**: `0.170.1+26.4.1` (ou compatível com `26.4.1`) — necessária para carregar os dados (`data/`) de mods Fabric somente-recursos
+- **Fabric API**: `0.170.1+26.4.1` (or compatible with `26.4.1`) — required to load `data/` from data-only Fabric mods
 - **Java**: `>=25`
-- **Create Fly**: `modid: create`, versão `>=6.0.9-` (ex.: `6.0.9-3`)
+- **Create Fly**: `modid: create`, version `>=6.0.9-` (e.g., `6.0.9-3`)
 
-> **Nota sobre compatibilidade**: até o momento, ainda não há release oficial do Create Fly para Minecraft `26.4.1` publicada no Modrinth ou no CurseForge (as releases oficiais mais recentes miram `26.3`). Durante o desenvolvimento, o mod é testado contra o build local da branch `port/26.4.1` do repositório `Create-Fly`.
+> **Compatibility note**: At this time, there is no official Create Fly release for Minecraft `26.4.1` published on Modrinth or CurseForge (the latest official releases target `26.3`). During development, this mod is tested against a local build from the `port/26.4.1` branch of `Create-Fly`.
 
-## Instalação
+## Installation
 
-1. Instale o **Fabric Loader** (`>=0.20.1`) para Minecraft `26.4.1` (cliente e/ou servidor).
-2. Coloque os jars da **Fabric API** e do **Create Fly** compatíveis na pasta `mods/`.
-3. Coloque o jar deste mod (`create-fly-renewable-recipes-26.4.1-<versão>.jar`) na pasta `mods/`.
-4. Inicie o jogo ou servidor.
+1. Install **Fabric Loader** (`>=0.20.1`) for Minecraft `26.4.1` (client and/or server).
+2. Place the compatible **Fabric API** and **Create Fly** jars in the `mods/` folder.
+3. Place this mod's jar (`create-fly-renewable-recipes-26.4.1-<version>.jar`) in the `mods/` folder.
+4. Launch the game or server.
 
-Por ser um mod de receitas com `"environment": "*"`, ele funciona tanto em **singleplayer** quanto em **servidor dedicado**.
+Because this is a recipe mod with `"environment": "*"`, it works in both **singleplayer** and **dedicated servers**.
 
-## Como compilar localmente
+## Building locally
 
-Requisitos: JDK 25.
+Requires JDK 25.
 
 ```bash
 ./gradlew build
 ```
 
-O arquivo `.jar` compilado será gerado em `build/libs/`.
+The compiled `.jar` file is output to `build/libs/`.
 
-## Licença
+## License
 
-Distribuído sob a licença **MIT**. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+Licensed under the **MIT License**. See [LICENSE](LICENSE) for details.

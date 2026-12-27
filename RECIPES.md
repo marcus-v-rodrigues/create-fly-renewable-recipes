@@ -1,16 +1,16 @@
-# Receitas — Create Fly: Renewable Recipes
+# Recipes — Create Fly: Renewable Recipes
 
-Tabela completa das **20 receitas** implementadas em `src/main/resources/data/renewable_recipes/recipe/` para revisão de balanceamento.
+Complete table of the **20 recipes** implemented under `src/main/resources/data/renewable_recipes/recipe/` for balance review.
 
-> **Unidades de fluido (droplets do Fabric)**
-> - `81000` droplets = **1 balde** (1000 mB)
-> - `27000` droplets = **1/3 de balde** / 1 garrafa (≈ 333 mB)
-> - `20250` droplets = **1/4 de balde** (250 mB)
-> - `13500` droplets = **1/6 de balde** (≈ 167 mB)
+> **Fluid units (Fabric droplets)**
+> - `81000` droplets = **1 bucket** (1000 mB)
+> - `27000` droplets = **1/3 bucket** / 1 bottle (≈ 333 mB)
+> - `20250` droplets = **1/4 bucket** (250 mB)
+> - `13500` droplets = **1/6 bucket** (≈ 167 mB)
 
-## Tabela de receitas
+## Recipe table
 
-| # | Tipo | Arquivo | Entradas (itens + fluido + calor/tempo) | Saída e quantidades |
+| # | Type | File | Inputs (items + fluid + heat/time) | Output & quantities |
 | :-: | :--- | :--- | :--- | :--- |
 | 1 | `create:compacting` | `compacting/coal_from_charcoal.json` | 2x `minecraft:charcoal` · `heated` | 1x `minecraft:coal` |
 | 2 | `create:compacting` | `compacting/calcite_from_bone_meal.json` | 4x `minecraft:bone_meal` + 1x `minecraft:cobblestone` + `13500` `minecraft:water` | 1x `minecraft:calcite` |
