@@ -1,20 +1,18 @@
 # Recipes — Create Fly: Renewable Recipes
 
-Recipes copied from Create-Ultimate-Factory, converted to this project’s data format. Optional-mod compatibility recipes are excluded.
-
 **33 recipes** in `src/main/resources/data/renewable_recipes/recipe/`.
 
 | File | Type | Inputs | Outputs |
 | --- | --- | --- | --- |
-| `compacting_asurine.json` | `create:compacting` | 4x create:zinc_nugget, 2x minecraft:gravel, 8100 droplets minecraft:water | 2x create:asurine |
+| `compacting_asurine.json` | `create:compacting` | 4x minecraft:gravel, minecraft:sand, 8100 droplets minecraft:water | create:asurine |
 | `compacting_blazepowder.json` | `create:compacting` | 6x minecraft:blaze_powder | minecraft:blaze_rod |
 | `compacting_calcite.json` | `create:compacting` | minecraft:gravel, 3x minecraft:bone_meal | minecraft:calcite |
 | `compacting_coalblock.json` | `create:compacting` | 9x minecraft:coal_block, 8100 droplets minecraft:lava | minecraft:diamond (30%) |
-| `compacting_crimsite.json` | `create:compacting` | 5x minecraft:iron_nugget, 2x minecraft:gravel, 8100 droplets minecraft:lava | 2x create:crimsite |
+| `compacting_crimsite.json` | `create:compacting` | 4x minecraft:gravel, minecraft:flint, 8100 droplets minecraft:lava | create:crimsite |
 | `compacting_deepslate.json` | `create:compacting` | minecraft:stone, 4050 droplets minecraft:lava | minecraft:deepslate |
-| `compacting_ochrum.json` | `create:compacting` | 2x minecraft:gold_nugget, 2x minecraft:gravel, 8100 droplets minecraft:lava | 2x create:ochrum |
+| `compacting_ochrum.json` | `create:compacting` | 4x minecraft:gravel, minecraft:soul_sand, 8100 droplets minecraft:lava | create:ochrum |
 | `compacting_tuff.json` | `create:compacting` | 9x minecraft:cobblestone, 4050 droplets minecraft:lava | minecraft:tuff (80%) |
-| `compacting_veridium.json` | `create:compacting` | 7x create:copper_nugget, 2x minecraft:gravel, 8100 droplets minecraft:lava | 2x create:veridium |
+| `compacting_veridium.json` | `create:compacting` | 6x minecraft:gravel, minecraft:clay_ball, 8100 droplets minecraft:lava | create:veridium |
 | `crushing_blackstone.json` | `create:crushing` | minecraft:blackstone | minecraft:wither_skeleton_skull (1%), minecraft:blackstone (25%) |
 | `crushing_brownmushroom.json` | `create:crushing` | minecraft:brown_mushroom_block | 2x minecraft:brown_mushroom, minecraft:brown_mushroom (75%), minecraft:red_mushroom (5%) |
 | `crushing_coral.json` | `create:crushing` | #renewable_recipes:corals | minecraft:heart_of_the_sea (1%) |

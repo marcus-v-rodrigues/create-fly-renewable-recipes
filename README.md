@@ -28,7 +28,7 @@ Recipes are JSON resources in `src/main/resources/data/renewable_recipes/recipe/
 - Item tags use the string form `"#namespace:tag"`, e.g. `"#minecraft:coals"` (not an object with a `tag` property).
 - Outputs use `results`, as item IDs or objects with `id`, optional `count`, and optional `chance` (see `ProcessingOutput` in Create Fly for exact fields).
 - Mixing recipes accept optional `processing_time` (default `100`), `fluid_ingredients`, `fluid_results`, and `heat_requirement`. Do not use camelCase `processingTime`.
-- Use registry IDs valid for the target Minecraft/Create Fly build. Copper nuggets use `minecraft:copper_nugget` here. 
+- Use registry IDs valid for the target Minecraft/Create Fly build.
 
 Example:
 
