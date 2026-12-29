@@ -1,12 +1,10 @@
 {
   "type": "create:splashing",
-  "ingredients": [
-    "minecraft:magma_cream"
-  ],
   "results": [
     {
       "id": "minecraft:slime_ball",
       "chance": 0.4
     }
-  ]
+  ],
+  "ingredient": "minecraft:magma_cream"
 }

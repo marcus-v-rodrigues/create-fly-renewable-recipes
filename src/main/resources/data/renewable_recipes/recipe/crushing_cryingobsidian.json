@@ -1,9 +1,5 @@
 {
   "type": "create:crushing",
-  "ingredients": [
-    "minecraft:crying_obsidian"
-  ],
-  "processingTime": 500,
   "results": [
     {
       "id": "create:powdered_obsidian"
@@ -16,5 +12,7 @@
       "id": "minecraft:amethyst_shard",
       "chance": 0.375
     }
-  ]
+  ],
+  "ingredient": "minecraft:crying_obsidian",
+  "processing_time": 500
 }

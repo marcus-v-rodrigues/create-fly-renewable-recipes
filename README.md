@@ -23,11 +23,12 @@ See [RECIPES.md](RECIPES.md) for the full list of recipes, ingredients, fluids, 
 Recipes are JSON resources in `src/main/resources/data/renewable_recipes/recipe/`. The installed Create Fly port is version **6.0.9** (Minecraft 26.4.1); the schema below was checked against its source in `../create-fly/`.
 
 - Use a recipe `type` such as `create:mixing`, `create:compacting`, `create:crushing`, `create:haunting` or `create:splashing`.
-- Item inputs use the plural `ingredients` array. Each entry is an item ingredient (usually an item ID string); repeated entries represent repeated inputs. Create Fly's `SizedIngredient.LIST_CODEC` decodes this field.
+- Basin recipes (`mixing`, `compacting`) use the plural `ingredients` array, decoded by `SizedIngredient.LIST_CODEC`.
+- Single-input processing recipes (`crushing`, `haunting`, `splashing`) use singular `ingredient`, decoded by `Ingredient.CODEC`.
 - Item tags use the string form `"#namespace:tag"`, e.g. `"#minecraft:coals"` (not an object with a `tag` property).
 - Outputs use `results`, as item IDs or objects with `id`, optional `count`, and optional `chance` (see `ProcessingOutput` in Create Fly for exact fields).
 - Mixing recipes accept optional `processing_time` (default `100`), `fluid_ingredients`, `fluid_results`, and `heat_requirement`. Do not use camelCase `processingTime`.
-- Use registry IDs valid for the target Minecraft/Create Fly build. Copper nuggets use `minecraft:copper_nugget` here.
+- Use registry IDs valid for the target Minecraft/Create Fly build. Copper nuggets use `minecraft:copper_nugget` here. 
 
 Example:
 

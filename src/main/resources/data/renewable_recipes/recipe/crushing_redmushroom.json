@@ -1,9 +1,5 @@
 {
   "type": "create:crushing",
-  "ingredients": [
-    "minecraft:red_mushroom_block"
-  ],
-  "processingTime": 350,
   "results": [
     {
       "id": "minecraft:red_mushroom",
@@ -17,5 +13,7 @@
       "id": "minecraft:brown_mushroom",
       "chance": 0.05
     }
-  ]
+  ],
+  "ingredient": "minecraft:red_mushroom_block",
+  "processing_time": 350
 }

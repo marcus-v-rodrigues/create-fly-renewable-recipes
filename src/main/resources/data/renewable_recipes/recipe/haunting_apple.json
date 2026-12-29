@@ -1,12 +1,10 @@
 {
   "type": "create:haunting",
-  "ingredients": [
-    "minecraft:apple"
-  ],
   "results": [
     {
       "id": "minecraft:chorus_fruit",
       "chance": 0.3
     }
-  ]
+  ],
+  "ingredient": "minecraft:apple"
 }
