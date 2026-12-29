@@ -11,6 +11,6 @@
       "chance": 0.25
     }
   ],
-  "ingredient": "#minecraft:dead_corals",
+  "ingredient": "#renewable_recipes:dead_corals",
   "processing_time": 250
 }

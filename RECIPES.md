@@ -17,9 +17,9 @@ Recipes copied from Create-Ultimate-Factory, converted to this project’s data 
 | `compacting_veridium.json` | `create:compacting` | 7x create:copper_nugget, 2x minecraft:gravel, 8100 droplets minecraft:lava | 2x create:veridium |
 | `crushing_blackstone.json` | `create:crushing` | minecraft:blackstone | minecraft:wither_skeleton_skull (1%), minecraft:blackstone (25%) |
 | `crushing_brownmushroom.json` | `create:crushing` | minecraft:brown_mushroom_block | 2x minecraft:brown_mushroom, minecraft:brown_mushroom (75%), minecraft:red_mushroom (5%) |
-| `crushing_coral.json` | `create:crushing` | #minecraft:corals | minecraft:heart_of_the_sea (1%) |
+| `crushing_coral.json` | `create:crushing` | #renewable_recipes:corals | minecraft:heart_of_the_sea (1%) |
 | `crushing_cryingobsidian.json` | `create:crushing` | minecraft:crying_obsidian | create:powdered_obsidian, create:powdered_obsidian (50%), minecraft:amethyst_shard (38%) |
-| `crushing_deadcorals.json` | `create:crushing` | #minecraft:dead_corals | 3x minecraft:bone_meal, 3x minecraft:bone_meal (25%) |
+| `crushing_deadcorals.json` | `create:crushing` | #renewable_recipes:dead_corals | 3x minecraft:bone_meal, 3x minecraft:bone_meal (25%) |
 | `crushing_endstone.json` | `create:crushing` | minecraft:end_stone | minecraft:ender_pearl (8%), minecraft:end_stone (20%) |
 | `crushing_limestone.json` | `create:crushing` | create:limestone | minecraft:quartz (12%), minecraft:lapis_lazuli (8%) |
 | `crushing_netherite.json` | `create:crushing` | minecraft:nether_bricks | minecraft:nether_brick, minecraft:nether_brick (25%), minecraft:netherite_scrap (0%) |

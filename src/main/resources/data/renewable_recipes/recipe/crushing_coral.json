@@ -6,6 +6,6 @@
       "chance": 0.01
     }
   ],
-  "ingredient": "#minecraft:corals",
+  "ingredient": "#renewable_recipes:corals",
   "processing_time": 250
 }
