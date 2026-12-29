@@ -1,12 +1,8 @@
 {
   "type": "create:mixing",
   "ingredients": [
-    {
-      "tag": "minecraft:coals"
-    },
-    {
-      "tag": "minecraft:coals"
-    },
+    "#minecraft:coals",
+    "#minecraft:coals",
     "minecraft:blaze_powder"
   ],
   "results": [

@@ -18,6 +18,29 @@ See [RECIPES.md](RECIPES.md) for the full list of recipes, ingredients, fluids, 
 
 > **Compatibility note**: At this time, there is no official Create Fly release for Minecraft `26.4.1` published on Modrinth or CurseForge (the latest official releases target `26.3`). During development, this mod is tested against a local build from the `port/26.4.1` branch of `Create-Fly`.
 
+## Recipe format (Create Fly 6.0.9)
+
+Recipes are JSON resources in `src/main/resources/data/renewable_recipes/recipe/`. The installed Create Fly port is version **6.0.9** (Minecraft 26.4.1); the schema below was checked against its source in `../create-fly/`.
+
+- Use a recipe `type` such as `create:mixing`, `create:compacting`, `create:crushing`, `create:haunting` or `create:splashing`.
+- Item inputs use the plural `ingredients` array. Each entry is an item ingredient (usually an item ID string); repeated entries represent repeated inputs. Create Fly's `SizedIngredient.LIST_CODEC` decodes this field.
+- Item tags use the string form `"#namespace:tag"`, e.g. `"#minecraft:coals"` (not an object with a `tag` property).
+- Outputs use `results`, as item IDs or objects with `id`, optional `count`, and optional `chance` (see `ProcessingOutput` in Create Fly for exact fields).
+- Mixing recipes accept optional `processing_time` (default `100`), `fluid_ingredients`, `fluid_results`, and `heat_requirement`. Do not use camelCase `processingTime`.
+- Use registry IDs valid for the target Minecraft/Create Fly build. Copper nuggets use `minecraft:copper_nugget` here.
+
+Example:
+
+```json
+{
+  "type": "create:mixing",
+  "ingredients": ["#minecraft:coals", "#minecraft:coals", "minecraft:blaze_powder"],
+  "results": [{"id": "minecraft:gunpowder", "count": 3}]
+}
+```
+
+Recipe types may have additional fields or constraints; consult their `MAP_CODEC` implementation in Create Fly before adding one. Validate the JSON and launch a server to catch registry/codec errors.
+
 ## Installation
 
 1. Install **Fabric Loader** (`>=0.20.1`) for Minecraft `26.4.1` (client and/or server).
