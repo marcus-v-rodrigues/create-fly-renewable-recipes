@@ -1,0 +1,17 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    "minecraft:end_stone"
+  ],
+  "processingTime": 450,
+  "results": [
+    {
+      "id": "minecraft:ender_pearl",
+      "chance": 0.08
+    },
+    {
+      "id": "minecraft:end_stone",
+      "chance": 0.2
+    }
+  ]
+}

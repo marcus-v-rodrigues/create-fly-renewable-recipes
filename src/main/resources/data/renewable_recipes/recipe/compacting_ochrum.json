@@ -1,21 +1,21 @@
 {
   "type": "create:compacting",
   "ingredients": [
-    "minecraft:cobblestone",
-    "minecraft:cobblestone",
-    "minecraft:andesite"
+    "minecraft:gold_nugget",
+    "minecraft:gold_nugget",
+    "minecraft:gravel",
+    "minecraft:gravel"
   ],
   "fluid_ingredients": [
     {
       "type": "fluid_stack",
-      "amount": 20250,
+      "amount": 8100,
       "fluid": "minecraft:lava"
     }
   ],
-  "heat_requirement": "heated",
   "results": [
     {
-      "id": "minecraft:tuff",
+      "id": "create:ochrum",
       "count": 2
     }
   ]

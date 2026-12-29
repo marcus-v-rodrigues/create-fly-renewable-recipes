@@ -1,0 +1,16 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    "minecraft:red_sandstone"
+  ],
+  "processingTime": 150,
+  "results": [
+    {
+      "id": "minecraft:red_sand"
+    },
+    {
+      "id": "minecraft:nautilus_shell",
+      "chance": 0.01
+    }
+  ]
+}

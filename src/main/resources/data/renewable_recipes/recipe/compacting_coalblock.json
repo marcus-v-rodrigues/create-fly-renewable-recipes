@@ -8,19 +8,21 @@
     "minecraft:coal_block",
     "minecraft:coal_block",
     "minecraft:coal_block",
+    "minecraft:coal_block",
     "minecraft:coal_block"
   ],
+  "heatRequirement": "heated",
   "fluid_ingredients": [
     {
       "type": "fluid_stack",
-      "amount": 27000,
+      "amount": 8100,
       "fluid": "minecraft:lava"
     }
   ],
-  "heat_requirement": "superheated",
   "results": [
     {
-      "id": "minecraft:diamond"
+      "id": "minecraft:diamond",
+      "chance": 0.3
     }
   ]
 }

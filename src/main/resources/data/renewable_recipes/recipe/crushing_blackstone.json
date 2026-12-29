@@ -1,0 +1,17 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    "minecraft:blackstone"
+  ],
+  "processingTime": 350,
+  "results": [
+    {
+      "id": "minecraft:wither_skeleton_skull",
+      "chance": 0.01
+    },
+    {
+      "id": "minecraft:blackstone",
+      "chance": 0.25
+    }
+  ]
+}

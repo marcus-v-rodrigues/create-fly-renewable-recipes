@@ -1,10 +1,8 @@
 {
-  "type": "create:compacting",
+  "type": "create:haunting",
   "ingredients": [
-    "minecraft:charcoal",
     "minecraft:charcoal"
   ],
-  "heat_requirement": "heated",
   "results": [
     {
       "id": "minecraft:coal"

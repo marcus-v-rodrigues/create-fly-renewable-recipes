@@ -1,0 +1,17 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    "create:limestone"
+  ],
+  "processingTime": 250,
+  "results": [
+    {
+      "id": "minecraft:quartz",
+      "chance": 0.125
+    },
+    {
+      "id": "minecraft:lapis_lazuli",
+      "chance": 0.08
+    }
+  ]
+}

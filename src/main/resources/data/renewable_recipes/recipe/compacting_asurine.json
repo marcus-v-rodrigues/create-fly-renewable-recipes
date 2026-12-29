@@ -1,0 +1,24 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    "create:zinc_nugget",
+    "create:zinc_nugget",
+    "create:zinc_nugget",
+    "create:zinc_nugget",
+    "minecraft:gravel",
+    "minecraft:gravel"
+  ],
+  "fluid_ingredients": [
+    {
+      "type": "fluid_stack",
+      "amount": 8100,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:asurine",
+      "count": 2
+    }
+  ]
+}

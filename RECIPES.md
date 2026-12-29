@@ -1,34 +1,41 @@
 # Recipes — Create Fly: Renewable Recipes
 
-Complete table of the **20 recipes** implemented under `src/main/resources/data/renewable_recipes/recipe/` for balance review.
+Recipes copied from Create-Ultimate-Factory, converted to this project’s data format. Optional-mod compatibility recipes are excluded.
 
-> **Fluid units (Fabric droplets)**
-> - `81000` droplets = **1 bucket** (1000 mB)
-> - `27000` droplets = **1/3 bucket** / 1 bottle (≈ 333 mB)
-> - `20250` droplets = **1/4 bucket** (250 mB)
-> - `13500` droplets = **1/6 bucket** (≈ 167 mB)
+**33 recipes** in `src/main/resources/data/renewable_recipes/recipe/`.
 
-## Recipe table
-
-| # | Type | File | Inputs (items + fluid + heat/time) | Output & quantities |
-| :-: | :--- | :--- | :--- | :--- |
-| 1 | `create:compacting` | `compacting/coal_from_charcoal.json` | 2x `minecraft:charcoal` · `heated` | 1x `minecraft:coal` |
-| 2 | `create:compacting` | `compacting/calcite_from_bone_meal.json` | 4x `minecraft:bone_meal` + 1x `minecraft:cobblestone` + `13500` `minecraft:water` | 1x `minecraft:calcite` |
-| 3 | `create:compacting` | `compacting/dripstone_block_from_mud.json` | 2x `minecraft:mud` + 1x `minecraft:calcite` | 2x `minecraft:dripstone_block` |
-| 4 | `create:compacting` | `compacting/tuff_from_andesite.json` | 2x `minecraft:cobblestone` + 1x `minecraft:andesite` + `20250` `minecraft:lava` · `heated` | 2x `minecraft:tuff` |
-| 5 | `create:compacting` | `compacting/diamond_from_coal_blocks.json` | 8x `minecraft:coal_block` + `27000` `minecraft:lava` · `superheated` | 1x `minecraft:diamond` |
-| 6 | `create:compacting` | `compacting/deepslate_from_cobblestone.json` | 2x `minecraft:cobblestone` + 1x `minecraft:charcoal` + `13500` `minecraft:lava` · `heated` | 2x `minecraft:deepslate` |
-| 7 | `create:mixing` | `mixing/limestone_from_calcite.json` | 2x `minecraft:calcite` + 1x `minecraft:sand` + `20250` `minecraft:water` | 2x `create:limestone` |
-| 8 | `create:mixing` | `mixing/sulfur_from_tuff.json` | 2x `minecraft:tuff` + 1x `minecraft:netherrack` + `20250` `minecraft:lava` · `heated` | 2x `minecraft:sulfur` |
-| 9 | `create:mixing` | `mixing/gunpowder_from_sulfur_spike.json` | 1x `minecraft:sulfur_spike` + 2x `minecraft:charcoal` + 1x `minecraft:bone_meal` · `heated` | 4x `minecraft:gunpowder` |
-| 10 | `create:mixing` | `mixing/quartz_from_soul_sand.json` | 2x `minecraft:sand` + 1x `minecraft:soul_sand` + `20250` `minecraft:lava` · `heated` | 2x `minecraft:quartz` |
-| 11 | `create:mixing` | `mixing/redstone_from_copper_nuggets.json` | 2x `minecraft:copper_nugget` + 1x `minecraft:redstone` + 1x `create:cinder_flour` + `13500` `minecraft:lava` · `heated` | 3x `minecraft:redstone` |
-| 12 | `create:mixing` | `mixing/bone_meal_from_moss.json` | 2x `minecraft:moss_block` + 1x `minecraft:calcite` + `20250` `minecraft:water` | 4x `minecraft:bone_meal` |
-| 13 | `create:mixing` | `mixing/dirt_from_compost.json` | 1x `minecraft:gravel` + 1x `minecraft:sand` + 2x `minecraft:bone_meal` + `13500` `minecraft:water` | 2x `minecraft:dirt` |
-| 14 | `create:crushing` | `crushing/pointed_dripstone_from_block.json` | 1x `minecraft:dripstone_block` · `200 ticks` | 2x `minecraft:pointed_dripstone` + 75% 1x `minecraft:pointed_dripstone` + 25% 1x `minecraft:clay_ball` |
-| 15 | `create:crushing` | `crushing/sulfur_spike_from_sulfur.json` | 1x `minecraft:sulfur` · `200 ticks` | 2x `minecraft:sulfur_spike` + 50% 1x `minecraft:sulfur_spike` + 25% 1x `minecraft:gunpowder` |
-| 16 | `create:crushing` | `crushing/honeycomb_from_block.json` | 1x `minecraft:honeycomb_block` · `150 ticks` | 3x `minecraft:honeycomb` + 50% 1x `minecraft:honeycomb` |
-| 17 | `create:milling` | `milling/clay_balls_from_mud.json` | 1x `minecraft:mud` · `100 ticks` | 2x `minecraft:clay_ball` + 50% 1x `minecraft:clay_ball` |
-| 18 | `create:milling` | `milling/sand_from_flint.json` | 1x `minecraft:flint` · `100 ticks` | 1x `minecraft:sand` + 25% 1x `minecraft:clay_ball` |
-| 19 | `create:filling` | `filling/magma_block_from_netherrack.json` | 1x `minecraft:netherrack` + `20250` `minecraft:lava` | 1x `minecraft:magma_block` |
-| 20 | `minecraft:blasting` | `blasting/terracotta_from_packed_mud.json` | 1x `minecraft:packed_mud` · `100 ticks`, `0.15 xp` | 1x `minecraft:terracotta` |
+| File | Type | Inputs | Outputs |
+| --- | --- | --- | --- |
+| `compacting_asurine.json` | `create:compacting` | 4x create:zinc_nugget, 2x minecraft:gravel, 8100 droplets minecraft:water | 2x create:asurine |
+| `compacting_blazepowder.json` | `create:compacting` | 6x minecraft:blaze_powder | minecraft:blaze_rod |
+| `compacting_calcite.json` | `create:compacting` | minecraft:gravel, 3x minecraft:bone_meal | minecraft:calcite |
+| `compacting_coalblock.json` | `create:compacting` | 9x minecraft:coal_block, 8100 droplets minecraft:lava | minecraft:diamond (30%) |
+| `compacting_crimsite.json` | `create:compacting` | 5x minecraft:iron_nugget, 2x minecraft:gravel, 8100 droplets minecraft:lava | 2x create:crimsite |
+| `compacting_deepslate.json` | `create:compacting` | minecraft:stone, 4050 droplets minecraft:lava | minecraft:deepslate |
+| `compacting_ochrum.json` | `create:compacting` | 2x minecraft:gold_nugget, 2x minecraft:gravel, 8100 droplets minecraft:lava | 2x create:ochrum |
+| `compacting_tuff.json` | `create:compacting` | 9x minecraft:cobblestone, 4050 droplets minecraft:lava | minecraft:tuff (80%) |
+| `compacting_veridium.json` | `create:compacting` | 7x create:copper_nugget, 2x minecraft:gravel, 8100 droplets minecraft:lava | 2x create:veridium |
+| `crushing_blackstone.json` | `create:crushing` | minecraft:blackstone | minecraft:wither_skeleton_skull (1%), minecraft:blackstone (25%) |
+| `crushing_brownmushroom.json` | `create:crushing` | minecraft:brown_mushroom_block | 2x minecraft:brown_mushroom, minecraft:brown_mushroom (75%), minecraft:red_mushroom (5%) |
+| `crushing_coral.json` | `create:crushing` | #create_ultimate_factory:corals | minecraft:heart_of_the_sea (1%) |
+| `crushing_cryingobsidian.json` | `create:crushing` | minecraft:crying_obsidian | create:powdered_obsidian, create:powdered_obsidian (50%), minecraft:amethyst_shard (38%) |
+| `crushing_deadcorals.json` | `create:crushing` | #create_ultimate_factory:dead_corals | 3x minecraft:bone_meal, 3x minecraft:bone_meal (25%) |
+| `crushing_endstone.json` | `create:crushing` | minecraft:end_stone | minecraft:ender_pearl (8%), minecraft:end_stone (20%) |
+| `crushing_limestone.json` | `create:crushing` | create:limestone | minecraft:quartz (12%), minecraft:lapis_lazuli (8%) |
+| `crushing_netherite.json` | `create:crushing` | minecraft:nether_bricks | minecraft:nether_brick, minecraft:nether_brick (25%), minecraft:netherite_scrap (0%) |
+| `crushing_redmushroom.json` | `create:crushing` | minecraft:red_mushroom_block | 2x minecraft:red_mushroom, minecraft:red_mushroom (75%), minecraft:brown_mushroom (5%) |
+| `crushing_redsandstone.json` | `create:crushing` | minecraft:red_sandstone | minecraft:red_sand, minecraft:nautilus_shell (1%) |
+| `crushing_scoria.json` | `create:crushing` | create:scoria | minecraft:blaze_powder (12%) |
+| `crushing_soulsand.json` | `create:crushing` | minecraft:soul_sand | minecraft:glowstone_dust (12%) |
+| `haunting_apple.json` | `create:haunting` | minecraft:apple | minecraft:chorus_fruit (30%) |
+| `haunting_charcoal.json` | `create:haunting` | minecraft:charcoal | minecraft:coal |
+| `haunting_netherrack.json` | `create:haunting` | minecraft:basalt | minecraft:netherrack |
+| `haunting_obsidian.json` | `create:haunting` | minecraft:obsidian | minecraft:crying_obsidian (12%) |
+| `haunting_spidereye.json` | `create:haunting` | minecraft:spider_eye | minecraft:fermented_spider_eye |
+| `haunting_witherrose.json` | `create:haunting` | minecraft:poppy | minecraft:wither_rose |
+| `mixing_dripstone.json` | `create:mixing` | minecraft:calcite, 16200 droplets minecraft:water | minecraft:dripstone_block |
+| `mixing_gunpowder.json` | `create:mixing` | 2x #minecraft:coals, minecraft:blaze_powder | 3x minecraft:gunpowder |
+| `mixing_redstone.json` | `create:mixing` | minecraft:netherrack, minecraft:flint, 4050 droplets minecraft:lava | minecraft:redstone |
+| `splashing_magma_cream.json` | `create:splashing` | minecraft:magma_cream | minecraft:slime_ball (40%) |
+| `splashing_packed_ice.json` | `create:splashing` | minecraft:packed_ice | minecraft:blue_ice |
+| `splashing_terracotta.json` | `create:splashing` | #minecraft:terracotta | minecraft:terracotta |

@@ -1,22 +1,19 @@
 {
   "type": "create:mixing",
   "ingredients": [
-    "minecraft:sand",
-    "minecraft:sand",
-    "minecraft:soul_sand"
+    "minecraft:netherrack",
+    "minecraft:flint"
   ],
   "fluid_ingredients": [
     {
       "type": "fluid_stack",
-      "amount": 20250,
+      "amount": 4050,
       "fluid": "minecraft:lava"
     }
   ],
-  "heat_requirement": "heated",
   "results": [
     {
-      "id": "minecraft:quartz",
-      "count": 2
+      "id": "minecraft:redstone"
     }
   ]
 }
