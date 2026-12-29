@@ -1,11 +1,12 @@
 {
   "type": "create:compacting",
   "ingredients": [
+    "minecraft:iron_nugget",
     "minecraft:gravel",
     "minecraft:gravel",
     "minecraft:gravel",
     "minecraft:gravel",
-    "minecraft:flint"
+    "minecraft:gravel"
   ],
   "fluid_ingredients": [
     {
@@ -16,7 +17,8 @@
   ],
   "results": [
     {
-      "id": "create:crimsite"
+      "id": "create:crimsite",
+      "count": 2
     }
   ]
 }

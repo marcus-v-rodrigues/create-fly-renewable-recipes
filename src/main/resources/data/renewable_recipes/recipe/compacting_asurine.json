@@ -1,11 +1,12 @@
 {
   "type": "create:compacting",
   "ingredients": [
+    "create:zinc_nugget",
     "minecraft:gravel",
     "minecraft:gravel",
     "minecraft:gravel",
     "minecraft:gravel",
-    "minecraft:sand"
+    "minecraft:gravel"
   ],
   "fluid_ingredients": [
     {
@@ -16,7 +17,8 @@
   ],
   "results": [
     {
-      "id": "create:asurine"
+      "id": "create:asurine",
+      "count": 2
     }
   ]
 }

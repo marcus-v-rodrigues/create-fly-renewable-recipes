@@ -1,11 +1,12 @@
 {
   "type": "create:compacting",
   "ingredients": [
+    "minecraft:gold_nugget",
     "minecraft:gravel",
     "minecraft:gravel",
     "minecraft:gravel",
     "minecraft:gravel",
-    "minecraft:soul_sand"
+    "minecraft:gravel"
   ],
   "fluid_ingredients": [
     {
@@ -16,7 +17,8 @@
   ],
   "results": [
     {
-      "id": "create:ochrum"
+      "id": "create:ochrum",
+      "count": 3
     }
   ]
 }

@@ -1,13 +1,12 @@
 {
   "type": "create:compacting",
   "ingredients": [
+    "minecraft:copper_nugget",
+    "minecraft:copper_nugget",
     "minecraft:gravel",
     "minecraft:gravel",
     "minecraft:gravel",
-    "minecraft:gravel",
-    "minecraft:gravel",
-    "minecraft:gravel",
-    "minecraft:clay_ball"
+    "minecraft:gravel"
   ],
   "fluid_ingredients": [
     {
@@ -18,7 +17,8 @@
   ],
   "results": [
     {
-      "id": "create:veridium"
+      "id": "create:veridium",
+      "count": 2
     }
   ]
 }
